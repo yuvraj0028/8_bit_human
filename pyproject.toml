@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "8-bit-human"
+version = "0.1.0"
+description = "A satirical terminal survival roguelike where RAM is the last human resource."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "textual>=0.80.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.6",
+]
+
+[project.scripts]
+8-bit-human = "eight_bit_human.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/eight_bit_human"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
