@@ -10,6 +10,18 @@ readme = "README.md"
 requires-python = ">=3.12"
 license = "MIT"
 license-files = ["LICENSE"]
+authors = [{ name = "Yuvraj Singh", email = "yuvraj.work28@gmail.com" }]
+keywords = ["roguelike", "terminal", "textual", "tui", "game", "ascii"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Games/Entertainment :: Role-Playing",
+]
 dependencies = [
   "textual>=0.80.0",
 ]
@@ -18,7 +30,14 @@ dependencies = [
 dev = [
   "pytest>=8.0",
   "ruff>=0.6",
+  "build>=1.2",
+  "twine>=5.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/yuvraj0028/8_bit_human"
+Repository = "https://github.com/yuvraj0028/8_bit_human"
+Issues = "https://github.com/yuvraj0028/8_bit_human/issues"
 
 [project.scripts]
 8-bit-human = "eight_bit_human.__main__:main"
