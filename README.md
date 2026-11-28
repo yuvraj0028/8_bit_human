@@ -77,4 +77,4 @@ pip install -e ".[dev]"
 4. **Replayability** — procedural runs, builds, and meaningful choices
 
 ## License
-TBD (recommend permissive open-source license, e.g. MIT or Apache-2.0).
+[MIT](LICENSE)

@@ -8,6 +8,8 @@ version = "0.1.0"
 description = "A satirical terminal survival roguelike where RAM is the last human resource."
 readme = "README.md"
 requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
 dependencies = [
   "textual>=0.80.0",
 ]
