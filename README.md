@@ -12,34 +12,46 @@
 - **Core loop:** Explore → Scavenge RAM/resources → Survive encounters → Upgrade → Defeat boss → Extract
 - **Lose conditions:** `OUT OF MEMORY` (RAM 0) or `HUMANITY LOST` (Humanity 0)
 
+## Install
+
+```bash
+# pip
+pip install 8-bit-human
+
+# pipx (isolated CLI install)
+pipx install 8-bit-human
+
+# uv
+uv tool install 8-bit-human
+```
+
+Run:
+
+```bash
+8-bit-human
+# or
+python -m eight_bit_human
+```
+
 ## Status
 Playable prototype with Phase 2/3 iteration features implemented on top of MVP.
-- [Game Plan](docs/GAME_PLAN.md)
-- [MVP Spec](docs/MVP_SPEC.md)
 
 ## Stack
 - **Language:** Python 3.12+
 - **TUI:** Textual (+ Rich)
 - **Distribution:** `pip`/`pipx`/`uv` (offline-capable runtime)
 
-## Setup & Run
+## Development Setup
 ```bash
-# create venv and install (recommended)
+git clone https://github.com/yuvraj0028/8_bit_human.git
+cd 8_bit_human
 uv venv .venv
 uv pip install -e ".[dev]" -p .venv/bin/python
 
-# run
+# run from source
 .venv/bin/8-bit-human
-# or (with venv activated)
-python -m eight_bit_human
-```
-
-Without `uv`, use standard venv/pip:
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -e ".[dev]"
-8-bit-human
+# or
+.venv/bin/python -m eight_bit_human
 ```
 
 ## Controls
