@@ -33,13 +33,10 @@ Run:
 python -m eight_bit_human
 ```
 
-## Status
-Playable prototype with Phase 2/3 iteration features implemented on top of MVP.
-
 ## Stack
 - **Language:** Python 3.12+
-- **TUI:** Textual (+ Rich)
-- **Distribution:** `pip`/`pipx`/`uv` (offline-capable runtime)
+- **TUI:** [Textual](https://textual.textualize.io/) + Rich
+- **Distribution:** PyPI (`pip` / `pipx` / `uv`)
 
 ## Development Setup
 ```bash
@@ -77,9 +74,11 @@ uv pip install -e ".[dev]" -p .venv/bin/python
 
 ## Development
 ```bash
-# in project venv
+# run checks from project venv
 .venv/bin/python -m compileall src tests
 .venv/bin/python -m pytest -q
+.venv/bin/python -m ruff check src tests
+.venv/bin/python -m ruff format --check src tests
 ```
 
 ## Design Pillars
