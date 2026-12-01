@@ -33,6 +33,14 @@ Run:
 python -m eight_bit_human
 ```
 
+## Terminal Size
+
+The game uses a fixed, non-scrollable 55x33 map with the HUD beside it.
+
+- **Minimum:** 116 columns x 51 rows.
+- If your terminal or split pane is smaller than that, the map or HUD will clip.
+- Wider terminals automatically switch the map to larger 2-character tiles.
+
 ## Stack
 - **Language:** Python 3.12+
 - **TUI:** [Textual](https://textual.textualize.io/) + Rich

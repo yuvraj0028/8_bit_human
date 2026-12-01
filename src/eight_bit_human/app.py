@@ -737,12 +737,12 @@ class EightBitHumanApp(App):
     }
     #main_row { height: 1fr; min-height: 24; }
     #map {
-        width: 3fr; min-width: 86; height: 100%;
+        width: 1fr; min-width: 59; height: 100%;
         border: round $secondary; padding: 0 1; overflow: hidden;
         content-align: center middle;
     }
     #info {
-        width: 3fr; min-width: 38; max-width: 56; height: 100%;
+        width: 56; min-width: 38; max-width: 56; height: 100%;
         border: round $secondary; padding: 0 1; overflow: auto;
     }
     #log {

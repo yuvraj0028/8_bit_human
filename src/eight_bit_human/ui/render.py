@@ -597,8 +597,7 @@ def _dynamic_tips(state: GameState) -> list[str]:
             tips.append("You're on the final EX. Press 'e' or Enter to choose your ending.")
         else:
             tips.append(
-                "You're on an open EX. Move off and back on, "
-            "or press 'e' if prompted, to advance."
+                "You're on an open EX. Move off and back on, or press 'e' if prompted, to advance."
             )
     if state.shop_pos == (px, py):
         tips.append("You're on a SHOP (SH). Press 'e' or Enter to buy upgrades with Tokens.")
@@ -619,8 +618,7 @@ def _dynamic_tips(state: GameState) -> list[str]:
             on_exit = state.exit_pos == (boss.x, boss.y)
             loc = "on the EX tile (EX hidden until defeated)" if on_exit else f"roughly to the {d}"
             tips.append(
-                f"Boss alive: {_enemy_label(boss)} is {loc}. "
-            "Defeat it to unlock/reveal EX."
+                f"Boss alive: {_enemy_label(boss)} is {loc}. Defeat it to unlock/reveal EX."
             )
     else:
         d = _direction_to((px, py), state.exit_pos)

@@ -26,8 +26,7 @@ EVENTS = {
                 "label": "Accept premium token bundle (+18 tokens, -8 humanity)",
                 "effects": {"tokens": 18, "humanity": -8},
                 "log": (
-                    "NPC: You subscribe to a token bundle. "
-                    "Your wallet grows; your soul buffers."
+                    "NPC: You subscribe to a token bundle. Your wallet grows; your soul buffers."
                 ),
             },
             "2": {
