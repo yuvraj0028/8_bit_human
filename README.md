@@ -6,6 +6,8 @@
 
 `8-bit-human` is an open-source, retro-style terminal survival roguelike set in an AI-dominated dystopia where **RAM is the most valuable resource**. Explore abandoned compute facilities, fight parody AI agents, manage scarce resources, upgrade your hardware, and survive the memory apocalypse — all from your terminal.
 
+![screen shot of actual game](https://private-user-images.githubusercontent.com/96447724/724845284-9d9f38ff-05db-491a-b33d-c34288a4f240.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYxMjA4ODcsIm5iZiI6MTc5NjEyMDU4NywicGF0aCI6Ii85NjQ0NzcyNC83MjQ4NDUyODQtOWQ5ZjM4ZmYtMDVkYi00OTFhLWIzM2QtYzM0Mjg4YTRmMjQwLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMDElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjAxVDEwMjMwN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTE5OGIwYzc5NzZjNDM1NDExNTIyYTJkNDY4YjI3ZGNmZTFmYzAyMzFjZWYwYTkxMzkzMjc2YzM1MzE1ODFlNzgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.axARmwD3x_MkPq8qPQqXzZvC5_lDo-XnjPAVGQV-W-A)
+
 ## Concept
 - **Genre:** Survival roguelike (TUI)
 - **Platform:** Linux, macOS, Windows (ANSI-compatible terminals)
